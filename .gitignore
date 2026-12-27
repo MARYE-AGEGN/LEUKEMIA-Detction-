@@ -1,0 +1,17 @@
+# Raw datasets and large preprocessing caches (never commit to Git)
+C-NMC 2019 (PKG)/
+Acute Lymphoblastic Leukemia (ALL) Image Dataset/
+all image dataset/
+ALL_IDB2/
+ALL-IDB2/
+cnmc_corrected/cache/
+
+# Python artifacts
+**/__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+path_a,patient_a,cluster_a,label_a,path_b,patient_b,cluster_b,label_b,d4_view,pearson_r_32,mae_32,fg_rgb_corr_320,fg_rgb_mae_320,fg_rgb_max_320,shifted_exact_drop_b
+C-NMC_training_data/fold_0/hem/UID_H7_14_1_hem.bmp,H7,CL_H7,0,C-NMC_training_data/fold_2/hem/UID_H2_45_1_hem.bmp,H2,CL_H2,0,0,0.999781,0.1724,0.990915,0.5889,111.0,False
+C-NMC_training_data/fold_0/hem/UID_H7_15_1_hem.bmp,H7,CL_H7,0,C-NMC_training_data/fold_2/hem/UID_H2_47_2_hem.bmp,H2,CL_H2,0,0,0.999968,0.0361,0.995257,0.1862,104.0,False
+C-NMC_training_data/fold_0/hem/UID_H7_1_1_hem.bmp,H7,CL_H7,0,C-NMC_training_data/fold_2/hem/UID_H2_2_1_hem.bmp,H2,CL_H2,0,0,0.999998,0.0032,0.999163,0.0132,116.0,True
+C-NMC_training_data/fold_0/hem/UID_H7_2_1_hem.bmp,H7,CL_H7,0,C-NMC_training_data/fold_2/hem/UID_H2_6_1_hem.bmp,H2,CL_H2,0,0,0.999948,0.0188,0.997987,0.1163,74.0,False
+C-NMC_training_data/fold_0/hem/UID_H7_2_2_hem.bmp,H7,CL_H7,0,C-NMC_training_data/fold_2/hem/UID_H2_6_3_hem.bmp,H2,CL_H2,0,0,0.999996,0.0032,0.999683,0.0141,32.0,True
+C-NMC_training_data/fold_0/hem/UID_H7_2_3_hem.bmp,H7,CL_H7,0,C-NMC_training_data/fold_2/hem/UID_H2_6_4_hem.bmp,H2,CL_H2,0,0,0.999937,0.0325,0.99715,0.1371,90.0,False
+C-NMC_training_data/fold_0/hem/UID_H7_3_1_hem.bmp,H7,CL_H7,0,C-NMC_training_data/fold_2/hem/UID_H2_10_1_hem.bmp,H2,CL_H2,0,0,0.999971,0.021,0.996495,0.078,115.0,False
+C-NMC_training_data/fold_0/hem/UID_H7_3_2_hem.bmp,H7,CL_H7,0,C-NMC_training_data/fold_2/hem/UID_H2_10_3_hem.bmp,H2,CL_H2,0,0,0.999991,0.0105,0.998011,0.0451,88.0,False
+C-NMC_training_data/fold_0/hem/UID_H7_7_1_hem.bmp,H7,CL_H7,0,C-NMC_training_data/fold_2/hem/UID_H2_25_1_hem.bmp,H2,CL_H2,0,0,0.999991,0.0125,0.998257,0.0476,112.0,False
+C-NMC_training_data/fold_0/hem/UID_H7_8_1_hem.bmp,H7,CL_H7,0,C-NMC_training_data/fold_2/hem/UID_H2_29_1_hem.bmp,H2,CL_H2,0,0,0.999875,0.043,0.994143,0.2099,98.0,False

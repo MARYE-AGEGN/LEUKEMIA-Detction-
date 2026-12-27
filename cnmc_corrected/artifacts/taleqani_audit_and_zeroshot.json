@@ -1,0 +1,308 @@
+{
+  "dataset_name": "Acute Lymphoblastic Leukemia (ALL) Image Dataset (Taleqani Hospital)",
+  "official_segmented_audit": {
+    "Benign": {
+      "n_images": 504,
+      "n_blank_lt1pct": 0,
+      "blank_rate": 0.0,
+      "mean_nonblack_frac": 0.0999
+    },
+    "Early": {
+      "n_images": 985,
+      "n_blank_lt1pct": 0,
+      "blank_rate": 0.0,
+      "mean_nonblack_frac": 0.1078
+    },
+    "Pre": {
+      "n_images": 963,
+      "n_blank_lt1pct": 0,
+      "blank_rate": 0.0,
+      "mean_nonblack_frac": 0.219
+    },
+    "Pro": {
+      "n_images": 804,
+      "n_blank_lt1pct": 198,
+      "blank_rate": 0.2463,
+      "mean_nonblack_frac": 0.0206
+    }
+  },
+  "original_raw_fovs": 3256,
+  "exact_md5_dups_dropped": 40,
+  "unique_fovs": 3216,
+  "subtype_counts_unique_fovs": {
+    "Early": 985,
+    "Pre": 963,
+    "Pro": 764,
+    "Benign": 504
+  },
+  "extraction_status_by_subtype": {
+    "Benign": {
+      "segmented": 504,
+      "fallback_largest": 0,
+      "failed": 0
+    },
+    "Early": {
+      "segmented": 985,
+      "fallback_largest": 0,
+      "failed": 0
+    },
+    "Pre": {
+      "segmented": 963,
+      "fallback_largest": 0,
+      "failed": 0
+    },
+    "Pro": {
+      "segmented": 764,
+      "fallback_largest": 0,
+      "failed": 0
+    }
+  },
+  "extraction_fail_rates": {
+    "Benign": 0.0,
+    "Early": 0.0,
+    "Pre": 0.0,
+    "Pro": 0.0
+  },
+  "n_extracted_cells": 12335,
+  "n_evaluated_fovs": 3216,
+  "patient_ids_available": false,
+  "zeroshot_results": {
+    "e2e_wavelet_only": {
+      "temperature_frozen": 0.6991,
+      "threshold_frozen": 0.73,
+      "cell_metrics": {
+        "n": 12335,
+        "threshold": 0.73,
+        "weighted_f1": 0.0676119013267785,
+        "macro_f1": 0.14980137573945523,
+        "balanced_accuracy": 0.49757265181251537,
+        "accuracy": 0.16668017835427645,
+        "f1_all": 0.03000849296970841,
+        "f1_hem": 0.26959425850920204,
+        "sensitivity_all": 0.01528993172420425,
+        "specificity_hem": 0.9798553719008265,
+        "precision_all": 0.803030303030303,
+        "precision_hem": 0.15629892065584577,
+        "roc_auc": 0.4046103348303517,
+        "pr_auc": 0.8107238015278603,
+        "brier": 0.7906021145765899,
+        "ece_15bins": 0.7975626649221753
+      },
+      "fov_metrics": {
+        "n": 3216,
+        "threshold": 0.73,
+        "weighted_f1": 0.042465093885411656,
+        "macro_f1": 0.13548387096774195,
+        "balanced_accuracy": 0.5,
+        "accuracy": 0.15671641791044777,
+        "f1_all": 0.0,
+        "f1_hem": 0.2709677419354839,
+        "sensitivity_all": 0.0,
+        "specificity_hem": 1.0,
+        "precision_all": 0.0,
+        "precision_hem": 0.15671641791044777,
+        "roc_auc": 0.36402291988575175,
+        "pr_auc": 0.8005947236280646,
+        "brier": 0.7777130512409112,
+        "ece_15bins": 0.7958457466332849
+      },
+      "fov_subtype_accuracy": {
+        "Benign": 1.0,
+        "Early": 0.0,
+        "Pre": 0.0,
+        "Pro": 0.0
+      },
+      "n_cells": 12335,
+      "n_fovs": 3216
+    },
+    "e2e_rgb_only": {
+      "temperature_frozen": 1.041,
+      "threshold_frozen": 0.51,
+      "cell_metrics": {
+        "n": 12335,
+        "threshold": 0.51,
+        "weighted_f1": 0.0447772759591041,
+        "macro_f1": 0.13677279170667092,
+        "balanced_accuracy": 0.4991235548713759,
+        "accuracy": 0.15760032428050263,
+        "f1_all": 0.002687398022842883,
+        "f1_hem": 0.27085818539049894,
+        "sensitivity_all": 0.0013462832964708145,
+        "specificity_hem": 0.996900826446281,
+        "precision_all": 0.7,
+        "precision_hem": 0.15671944782785222,
+        "roc_auc": 0.4643493712443742,
+        "pr_auc": 0.8273014413311206,
+        "brier": 0.7055785884525968,
+        "ece_15bins": 0.7510958099978466
+      },
+      "fov_metrics": {
+        "n": 3216,
+        "threshold": 0.51,
+        "weighted_f1": 0.042465093885411656,
+        "macro_f1": 0.13548387096774195,
+        "balanced_accuracy": 0.5,
+        "accuracy": 0.15671641791044777,
+        "f1_all": 0.0,
+        "f1_hem": 0.2709677419354839,
+        "sensitivity_all": 0.0,
+        "specificity_hem": 1.0,
+        "precision_all": 0.0,
+        "precision_hem": 0.15671641791044777,
+        "roc_auc": 0.4355524535281172,
+        "pr_auc": 0.8223821011848211,
+        "brier": 0.700375856762653,
+        "ece_15bins": 0.7499409679720989
+      },
+      "fov_subtype_accuracy": {
+        "Benign": 1.0,
+        "Early": 0.0,
+        "Pre": 0.0,
+        "Pro": 0.0
+      },
+      "n_cells": 12335,
+      "n_fovs": 3216
+    },
+    "e2e_fusion": {
+      "temperature_frozen": 0.8663,
+      "threshold_frozen": 0.465,
+      "cell_metrics": {
+        "n": 12335,
+        "threshold": 0.465,
+        "weighted_f1": 0.04956091067523017,
+        "macro_f1": 0.13788900174759539,
+        "balanced_accuracy": 0.49042774893326524,
+        "accuracy": 0.15711390352655047,
+        "f1_all": 0.009148956447155247,
+        "f1_hem": 0.26662904704803553,
+        "sensitivity_all": 0.004615828445042792,
+        "specificity_hem": 0.9762396694214877,
+        "precision_all": 0.5106382978723404,
+        "precision_hem": 0.15439915039620947,
+        "roc_auc": 0.4169613317078327,
+        "pr_auc": 0.8049344394336635,
+        "brier": 0.7609766860575772,
+        "ece_15bins": 0.784401515327639
+      },
+      "fov_metrics": {
+        "n": 3216,
+        "threshold": 0.465,
+        "weighted_f1": 0.04231933393816287,
+        "macro_f1": 0.13501882732651962,
+        "balanced_accuracy": 0.498015873015873,
+        "accuracy": 0.15609452736318408,
+        "f1_all": 0.0,
+        "f1_hem": 0.27003765465303925,
+        "sensitivity_all": 0.0,
+        "specificity_hem": 0.996031746031746,
+        "precision_all": 0.0,
+        "precision_hem": 0.15619166148102054,
+        "roc_auc": 0.3481762419815517,
+        "pr_auc": 0.7893362901384622,
+        "brier": 0.7549987115288508,
+        "ece_15bins": 0.7829019317215115
+      },
+      "fov_subtype_accuracy": {
+        "Benign": 0.996,
+        "Early": 0.0,
+        "Pre": 0.0,
+        "Pro": 0.0
+      },
+      "n_cells": 12335,
+      "n_fovs": 3216
+    },
+    "cv_effnet_fgnorm_logreg": {
+      "cell_metrics": {
+        "n": 12335,
+        "threshold": 0.5,
+        "weighted_f1": 0.2351891041212038,
+        "macro_f1": 0.2525668980436782,
+        "balanced_accuracy": 0.522747041792798,
+        "accuracy": 0.25342521280907987,
+        "f1_all": 0.22723839892590417,
+        "f1_hem": 0.27789539716145223,
+        "sensitivity_all": 0.13020482738724878,
+        "specificity_hem": 0.9152892561983471,
+        "precision_all": 0.8919631093544137,
+        "precision_hem": 0.16381621521678838,
+        "roc_auc": 0.5713247519031948,
+        "pr_auc": 0.8705453768166769,
+        "brier": 0.7324707808226277,
+        "ece_15bins": 0.7372451783394954
+      },
+      "fov_metrics": {
+        "n": 3216,
+        "threshold": 0.5,
+        "weighted_f1": 0.12206117067944461,
+        "macro_f1": 0.18520379277529952,
+        "balanced_accuracy": 0.5165841410310437,
+        "accuracy": 0.19558457711442787,
+        "f1_all": 0.09323519102698913,
+        "f1_hem": 0.2771723945236099,
+        "sensitivity_all": 0.04904129793510324,
+        "specificity_hem": 0.9841269841269841,
+        "precision_all": 0.9432624113475178,
+        "precision_hem": 0.1613008130081301,
+        "roc_auc": 0.5583532331319943,
+        "pr_auc": 0.8758829147809639,
+        "brier": 0.671388464485099,
+        "ece_15bins": 0.7193551822348173
+      },
+      "fov_subtype_accuracy": {
+        "Benign": 0.9841,
+        "Early": 0.0213,
+        "Pre": 0.1153,
+        "Pro": 0.0013
+      },
+      "n_cells": 12335,
+      "n_fovs": 3216
+    },
+    "cv_fgnorm_haar_xgb": {
+      "cell_metrics": {
+        "n": 12335,
+        "threshold": 0.5,
+        "weighted_f1": 0.04274917633587024,
+        "macro_f1": 0.1357653900059296,
+        "balanced_accuracy": 0.5000480815463025,
+        "accuracy": 0.15703283340089177,
+        "f1_all": 0.0001923076923076923,
+        "f1_hem": 0.2713384723195515,
+        "sensitivity_all": 9.616309260505818e-05,
+        "specificity_hem": 1.0,
+        "precision_all": 1.0,
+        "precision_hem": 0.1569644884060321,
+        "roc_auc": 0.43811105287460095,
+        "pr_auc": 0.8277756675544914,
+        "brier": 0.710196320833361,
+        "ece_15bins": 0.7580527972677639
+      },
+      "fov_metrics": {
+        "n": 3216,
+        "threshold": 0.5,
+        "weighted_f1": 0.042465093885411656,
+        "macro_f1": 0.13548387096774195,
+        "balanced_accuracy": 0.5,
+        "accuracy": 0.15671641791044777,
+        "f1_all": 0.0,
+        "f1_hem": 0.2709677419354839,
+        "sensitivity_all": 0.0,
+        "specificity_hem": 1.0,
+        "precision_all": 0.0,
+        "precision_hem": 0.15671641791044777,
+        "roc_auc": 0.39923897902327105,
+        "pr_auc": 0.8234080077373728,
+        "brier": 0.7099835995470873,
+        "ece_15bins": 0.7585582739843835
+      },
+      "fov_subtype_accuracy": {
+        "Benign": 1.0,
+        "Early": 0.0,
+        "Pre": 0.0,
+        "Pro": 0.0
+      },
+      "n_cells": 12335,
+      "n_fovs": 3216
+    }
+  },
+  "elapsed_min": 30.57
+}
