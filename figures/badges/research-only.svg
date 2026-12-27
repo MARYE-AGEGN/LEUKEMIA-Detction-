@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="22" role="img" aria-label="Status: Research Only">
+  <title>Status: Research Only</title>
+  <linearGradient id="s" x2="0" y2="100%">
+    <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <clipPath id="r">
+    <rect width="144" height="22" rx="4" fill="#fff"/>
+  </clipPath>
+  <g clip-path="url(#r)">
+    <rect width="48" height="22" fill="#334155"/>
+    <rect x="48" width="96" height="22" fill="#0E7C7B"/>
+    <rect width="144" height="22" fill="url(#s)"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Geneva,sans-serif" font-size="11">
+    <text x="24" y="15" fill="#010101" fill-opacity=".25">Status</text>
+    <text x="24" y="14">Status</text>
+    <text x="96" y="15" fill="#010101" fill-opacity=".25">Research Only</text>
+    <text x="96" y="14">Research Only</text>
+  </g>
+</svg>

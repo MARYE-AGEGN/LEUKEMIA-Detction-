@@ -1,0 +1,63 @@
+{
+  "filename": "cnmc_effnetb0_fusion_best.pt",
+  "release_tag": "v1.0-models",
+  "download_url": "https://github.com/MARYE-AGEGN/LEUKEMIA-Detction-/releases/download/v1.0-models/cnmc_effnetb0_fusion_best.pt",
+  "asset_api_url": "https://api.github.com/repos/MARYE-AGEGN/LEUKEMIA-Detction-/releases/assets/953407367",
+  "sha256": "704022bdb9fad88c19bdae3df191d42ba5555936ed4a5f3f8053f2105086bbb2",
+  "size_bytes": 18633083,
+  "architecture": "CNMCNet(mode=\"fusion\", dropout=0.30)",
+  "input_norm": "foreground_contrast_normalized",
+  "wavelet_subbands": "high_freq_only_LH_HL_HH",
+  "params_M": 4.583,
+  "best_epoch": 10,
+  "temperature": 0.8663,
+  "default_threshold": 0.465,
+  "ext_metrics": {
+    "n": 1820,
+    "threshold": 0.4649999999999999,
+    "weighted_f1": 0.7919830945179198,
+    "macro_f1": 0.764107564975343,
+    "balanced_accuracy": 0.7476509501537942,
+    "accuracy": 0.8038461538461539,
+    "f1_all": 0.8609271523178808,
+    "f1_hem": 0.6672879776328052,
+    "sensitivity_all": 0.9428327645051194,
+    "specificity_hem": 0.5524691358024691,
+    "precision_all": 0.7921146953405018,
+    "precision_hem": 0.8423529411764706,
+    "roc_auc": 0.8697752075169595,
+    "pr_auc": 0.89362383599154,
+    "brier": 0.13836617845588683,
+    "ece_15bins": 0.07596586718971778
+  },
+  "ext_ci": {
+    "weighted_f1": {
+      "mean": 0.7882769953599686,
+      "ci_low": 0.6753133536965463,
+      "ci_high": 0.8888160636303583
+    },
+    "macro_f1": {
+      "mean": 0.7513990836371965,
+      "ci_low": 0.6618844216318215,
+      "ci_high": 0.8249822122331564
+    },
+    "balanced_accuracy": {
+      "mean": 0.7419731103742445,
+      "ci_low": 0.6636642373479393,
+      "ci_high": 0.8067464112671094
+    },
+    "roc_auc": {
+      "mean": 0.8629285048355327,
+      "ci_low": 0.7552570097924776,
+      "ci_high": 0.9364358999010629
+    },
+    "pr_auc": {
+      "mean": 0.8796011347674,
+      "ci_low": 0.6885452158104975,
+      "ci_high": 0.9700472344293716
+    }
+  },
+  "ext_ece_raw": 0.06029714244561124,
+  "ext_n_patients_correct": 19,
+  "ext_n_patients_total": 27
+}

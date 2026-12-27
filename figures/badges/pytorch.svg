@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="22" role="img" aria-label="PyTorch: FP32 + EMA">
+  <title>PyTorch: FP32 + EMA</title>
+  <linearGradient id="s" x2="0" y2="100%">
+    <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <clipPath id="r">
+    <rect width="146" height="22" rx="4" fill="#fff"/>
+  </clipPath>
+  <g clip-path="url(#r)">
+    <rect width="71" height="22" fill="#334155"/>
+    <rect x="71" width="75" height="22" fill="#EE4C2C"/>
+    <rect width="146" height="22" fill="url(#s)"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Geneva,sans-serif" font-size="11">
+    <g transform="translate(7,4) scale(0.58)">
+      <path fill="#FF8A65" d="M12.2 2.4l1.6 1.6-2.8 2.8a6.2 6.2 0 1 1-4.4 10.6 6.2 6.2 0 0 1 0-8.8l5.6-6.2zm-.1 6.1a4 4 0 1 0 2.9 6.8 4 4 0 0 0 0-5.6l-1.5 1.5a1.9 1.9 0 0 1 0 2.7 1.9 1.9 0 0 1-2.7-2.7l1.3-2.7z"/>
+      <circle cx="15.8" cy="5.7" r="1.4" fill="#FFD1C1"/>
+    </g>
+    <text x="44" y="15" fill="#010101" fill-opacity=".25">PyTorch</text>
+    <text x="44" y="14">PyTorch</text>
+    <text x="108" y="15" fill="#010101" fill-opacity=".25">FP32 + EMA</text>
+    <text x="108" y="14">FP32 + EMA</text>
+  </g>
+</svg>

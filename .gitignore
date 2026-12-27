@@ -1,0 +1,26 @@
+# Raw datasets and image archives (never commit)
+C-NMC 2019 (PKG)/
+Acute Lymphoblastic Leukemia (ALL) Image Dataset/
+all image dataset/
+ALL_IDB2/
+ALL-IDB2/
+
+# Local working directory, caches, and model checkpoints
+cnmc_corrected/
+models/*.pt
+cache/
+
+# Personal documents and legacy notebooks
+**/Mip project.pdf
+**/CNMC2019_Wavelet_Fusion_Leukemia_Classification_HIGH_ACCURACY_1.ipynb
+**/MIPdownloaderesultsavedone.ipynb
+
+# Python, notebook, test, and OS artifacts
+**/__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+*.log
+.DS_Store
+Thumbs.db

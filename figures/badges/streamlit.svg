@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="22" role="img" aria-label="Streamlit: Web App">
+  <title>Streamlit: Web App</title>
+  <linearGradient id="s" x2="0" y2="100%">
+    <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <clipPath id="r">
+    <rect width="136" height="22" rx="4" fill="#fff"/>
+  </clipPath>
+  <g clip-path="url(#r)">
+    <rect width="77" height="22" fill="#334155"/>
+    <rect x="77" width="59" height="22" fill="#FF4B4B"/>
+    <rect width="136" height="22" fill="url(#s)"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Geneva,sans-serif" font-size="11">
+    <g transform="translate(7,5) scale(0.55)">
+      <path fill="#FF8A8A" d="M12 2L2 14h20L12 2z"/>
+      <path fill="#fff" d="M6 15l6-5 6 5H6z"/>
+    </g>
+    <text x="46" y="15" fill="#010101" fill-opacity=".25">Streamlit</text>
+    <text x="46" y="14">Streamlit</text>
+    <text x="106" y="15" fill="#010101" fill-opacity=".25">Web App</text>
+    <text x="106" y="14">Web App</text>
+  </g>
+</svg>

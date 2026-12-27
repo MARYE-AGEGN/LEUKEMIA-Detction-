@@ -1,0 +1,8 @@
+# Development, training, audit, cross-validation, and plotting dependencies.
+# Install alongside requirements.txt: pip install -r requirements.txt -r requirements-dev.txt
+scikit-learn==1.8.0
+scipy==1.17.1
+PyWavelets==1.8.0
+xgboost==3.3.0
+seaborn==0.13.2
+tqdm==4.70.0

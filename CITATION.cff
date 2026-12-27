@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, model weights, or findings in your research, please cite it using the metadata below."
+title: "Acute Lymphoblastic Leukemia Classification with Residual Gated RGB-Haar Wavelet Fusion"
+type: software
+version: "1.0.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/MARYE-AGEGN/LEUKEMIA-Detction-"
+authors:
+  - family-names: "Gebrie"
+    given-names: "Marye Agegn"
+keywords:
+  - acute lymphoblastic leukemia
+  - C-NMC 2019
+  - biomedical image classification
+  - EfficientNet-B0
+  - Haar wavelet transform
+  - gated multimodal fusion
+  - domain shift
+  - patient-disjoint validation
+  - Grad-CAM
+abstract: >
+  A patient-disjoint biomedical deep learning pipeline for classifying Acute
+  Lymphoblastic Leukemia (ALL) lymphoblasts versus healthy hematopoietic (HEM)
+  cells on the C-NMC 2019 benchmark. Combines an ImageNet-pretrained
+  EfficientNet-B0 encoder with a high-frequency 2D Haar wavelet detail branch
+  (LH/HL/HH) via residual gated fusion, foreground contrast normalization,
+  FP32 EMA training, 4x dihedral test-time augmentation, calibrated Grad-CAM
+  visualization, and cross-institutional zero-shot validation on the Taleqani
+  Hospital ALL dataset.

@@ -1,0 +1,145 @@
+{
+  "n_raw_total_images": 15114,
+  "n_raw_training": 10661,
+  "n_dropped_training_exact_dups": 104,
+  "n_dropped_training_shifted_exact_dups": 2,
+  "n_clean_training": 10555,
+  "n_raw_prelim_test": 1867,
+  "n_excluded_leaked_prelim": 47,
+  "excluded_leaked_prelim_patients": [
+    "55"
+  ],
+  "n_external_prelim_test": 1820,
+  "n_external_prelim_all": 1172,
+  "n_external_prelim_hem": 648,
+  "n_external_prelim_patients": 27,
+  "n_external_prelim_patients_all": 12,
+  "n_external_prelim_patients_hem": 15,
+  "n_unlabeled_final_test": 2586,
+  "filename_collisions_prelim_vs_final": 1867,
+  "raw_training_patients": 73,
+  "training_patient_clusters": 65,
+  "merged_super_clusters": {
+    "CL_20": [
+      "20",
+      "21"
+    ],
+    "CL_51": [
+      "51",
+      "75",
+      "78"
+    ],
+    "CL_H10": [
+      "H10",
+      "H3"
+    ],
+    "CL_H2": [
+      "H2",
+      "H4",
+      "H5",
+      "H6",
+      "H7"
+    ]
+  },
+  "cross_patient_exact_dup_edges": {
+    "20<->21": 71,
+    "H2<->H5": 2,
+    "H10<->H3": 1,
+    "51<->78": 11,
+    "51<->75": 10,
+    "H2<->H6": 1,
+    "H2<->H4": 3
+  },
+  "within_train_near_dup_verified_hits": 10,
+  "within_train_near_dup_merges": {
+    "H2<->H7": 1
+  },
+  "exact_dup_overlap_train_vs_prelim": 0,
+  "exact_dup_overlap_labeled_vs_final": 0,
+  "raw_near_dup_hits_train_vs_prelim_verified": 31,
+  "remaining_train_vs_ext_near_dup_hits": 0,
+  "official_split_summary": {
+    "fold_0": {
+      "n_images": 3527,
+      "n_all": 2397,
+      "n_hem": 1130,
+      "n_patients_all": 19,
+      "n_patients_hem": 9
+    },
+    "fold_1": {
+      "n_images": 3581,
+      "n_all": 2418,
+      "n_hem": 1163,
+      "n_patients_all": 11,
+      "n_patients_hem": 3
+    },
+    "fold_2": {
+      "n_images": 3553,
+      "n_all": 2457,
+      "n_hem": 1096,
+      "n_patients_all": 17,
+      "n_patients_hem": 14
+    },
+    "prelim_test": {
+      "n_images": 1867,
+      "n_all": 1219,
+      "n_hem": 648,
+      "n_patients_all": 13,
+      "n_patients_hem": 15
+    }
+  },
+  "cv_5fold_seed": 0,
+  "cv_5fold_summary": {
+    "score": 0.173841,
+    "seed": 0,
+    "folds": [
+      {
+        "fold": 0,
+        "n_images": 2122,
+        "n_all": 1439,
+        "n_hem": 683,
+        "all_ratio": 0.67813383600377,
+        "n_clusters_all": 7,
+        "n_clusters_hem": 5
+      },
+      {
+        "fold": 1,
+        "n_images": 2107,
+        "n_all": 1439,
+        "n_hem": 668,
+        "all_ratio": 0.6829615567157096,
+        "n_clusters_all": 10,
+        "n_clusters_hem": 4
+      },
+      {
+        "fold": 2,
+        "n_images": 2119,
+        "n_all": 1438,
+        "n_hem": 681,
+        "all_ratio": 0.6786219915054271,
+        "n_clusters_all": 10,
+        "n_clusters_hem": 4
+      },
+      {
+        "fold": 3,
+        "n_images": 2099,
+        "n_all": 1433,
+        "n_hem": 666,
+        "all_ratio": 0.6827060505002382,
+        "n_clusters_all": 8,
+        "n_clusters_hem": 4
+      },
+      {
+        "fold": 4,
+        "n_images": 2108,
+        "n_all": 1431,
+        "n_hem": 677,
+        "all_ratio": 0.678842504743833,
+        "n_clusters_all": 9,
+        "n_clusters_hem": 4
+      }
+    ]
+  },
+  "final_test_dup_pairs": 2,
+  "leakage_checks_passed": true
+}
